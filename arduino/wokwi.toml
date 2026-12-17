@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+elf = "build/pan_tilt.ino.elf"
+firmware = "build/pan_tilt.ino.hex"
+rfc2217ServerPort = 4000

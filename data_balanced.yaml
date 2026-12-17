@@ -1,0 +1,6 @@
+path: D:\portfolio project files\drone_detection_tracking_cv\dataset_balanced
+train: train/images
+val:   valid/images
+test:  D:\portfolio project files\drone_detection_tracking_cv\dataset_2class\test\images
+nc: 2
+names: [drone, bird]

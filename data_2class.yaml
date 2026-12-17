@@ -1,0 +1,6 @@
+train: D:/portfolio project files/drone_detection_tracking_cv/dataset_2class/train/images
+val:   D:/portfolio project files/drone_detection_tracking_cv/dataset_2class/valid/images
+test:  D:/portfolio project files/drone_detection_tracking_cv/dataset_2class/test/images
+
+nc: 2
+names: ['drone', 'bird']

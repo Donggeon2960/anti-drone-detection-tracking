@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "author": "Anti-Drone Pan/Tilt System",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 100,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "pan_servo",
+      "top": -80,
+      "left": -100,
+      "attrs": { "horn": "single" },
+      "label": "Pan (좌우)"
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "tilt_servo",
+      "top": -80,
+      "left": 120,
+      "attrs": { "horn": "single" },
+      "label": "Tilt (상하)"
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": 350,
+      "left": 0,
+      "attrs": { "pins": "4bit" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": -80,
+      "left": 350,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 10,
+      "left": 370,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    ["pan_servo:PWM", "uno:9",     "orange", []],
+    ["pan_servo:V+",  "uno:5V",    "red",    []],
+    ["pan_servo:GND", "uno:GND.1", "black",  []],
+
+    ["tilt_servo:PWM", "uno:10",    "orange", []],
+    ["tilt_servo:V+",  "uno:5V",    "red",    []],
+    ["tilt_servo:GND", "uno:GND.1", "black",  []],
+
+    ["lcd:VSS", "uno:GND.1", "black",  []],
+    ["lcd:VDD", "uno:5V",    "red",    []],
+    ["lcd:V0",  "uno:GND.1", "black",  []],
+    ["lcd:RS",  "uno:7",     "green",  []],
+    ["lcd:RW",  "uno:GND.1", "black",  []],
+    ["lcd:E",   "uno:8",     "blue",   []],
+    ["lcd:D4",  "uno:4",     "purple", []],
+    ["lcd:D5",  "uno:5",     "purple", []],
+    ["lcd:D6",  "uno:6",     "purple", []],
+    ["lcd:D7",  "uno:3",     "purple", []],
+    ["lcd:A",   "uno:5V",    "red",    []],
+    ["lcd:K",   "uno:GND.1", "black",  []],
+
+    ["led:A",  "r1:1",      "red",   []],
+    ["r1:2",   "uno:13",    "red",   []],
+    ["led:K",  "uno:GND.1", "black", []]
+  ]
+}

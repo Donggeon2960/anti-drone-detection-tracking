@@ -1,0 +1,28 @@
+.venv/
+data/
+models/
+train/
+valid/
+test/
+README.roboflow.txt
+README.dataset.txt
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+*.pt
+*.pth
+
+# 2026-09-29 GitHub 공개 준비 — 대용량·제3자 미디어·실행 파일 제외
+runs/
+results/**/weights/
+*.mp4
+*.m4a
+assets/
+real test video/
+test_videos/
+dataset_2class/
+dataset_balanced/
+tools/ffmpeg/
+*.exe
